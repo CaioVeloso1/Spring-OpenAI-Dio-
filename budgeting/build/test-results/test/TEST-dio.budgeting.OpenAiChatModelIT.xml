@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dio.budgeting.OpenAiChatModelIT" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-10T20:13:42.094Z" hostname="DESKTOP-0VP9NET" time="11.918">
+  <properties/>
+  <testcase name="should_receiveResponse_when_chatModelIsCalled()" classname="dio.budgeting.OpenAiChatModelIT" time="10.13"/>
+  <system-out><![CDATA[17:13:42.261 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [dio.budgeting.OpenAiChatModelIT]: OpenAiChatModelIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:13:42.353 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration dio.budgeting.BudgetingApplication for test class dio.budgeting.OpenAiChatModelIT
+17:13:42.426 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [dio.budgeting.OpenAiChatModelIT]: OpenAiChatModelIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:13:42.428 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration dio.budgeting.BudgetingApplication for test class dio.budgeting.OpenAiChatModelIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v4.0.10)
+
+2026-12-10T17:13:42.762-03:00  INFO 29080 --- [budgeting] [    Test worker] dio.budgeting.OpenAiChatModelIT          : Starting OpenAiChatModelIT using Java 21.0.12.1 with PID 29080 (started by Caio Veloso in C:\Users\Caio Veloso\Documents\repositorios\budgeting)
+2026-12-10T17:13:42.765-03:00  INFO 29080 --- [budgeting] [    Test worker] dio.budgeting.OpenAiChatModelIT          : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T17:13:43.854-03:00  INFO 29080 --- [budgeting] [    Test worker] dio.budgeting.OpenAiChatModelIT          : Started OpenAiChatModelIT in 1.373 seconds (process running for 2.98)
+Claro! Abaixo está um plano de ação em formato de tabela para se candidatar a uma vaga de desenvolvedor Java Júnior. Este plano inclui etapas que abrangem desde o aprendizado de habilidades essenciais até a preparação para entrevistas.
+
+| **Etapa**                | **Descrição**                                                                                     | **Prazo**          | **Status**       |
+|--------------------------|--------------------------------------------------------------------------------------------------|--------------------|------------------|
+| 1. Aprender Java         | Estudar fundamentos da linguagem Java, incluindo sintaxe, estruturas de dados e OOP.           | 1 mês              | Em andamento     |
+| 2. Praticar Programação  | Resolver problemas em plataformas como LeetCode, HackerRank e Codewars para ganhar prática.   | 2 meses            | Não iniciado      |
+| 3. Aprender Frameworks   | Estudar frameworks populares como Spring e Hibernate.                                           | 2 meses            | Não iniciado      |
+| 4. Criar Projetos        | Desenvolver pequenos projetos pessoais ou contribuir para projetos open-source.                  | 3 meses            | Não iniciado      |
+| 5. Aprender Git          | Aprender a usar Git para controle de versão e colaborar em projetos.                            | 1 mês              | Não iniciado      |
+| 6. Montar um Portfólio   | Criar um portfólio online com os projetos desenvolvidos e um resumo das habilidades adquiridas. | 1 mês              | Não iniciado      |
+| 7. Atualizar CV          | Escrever um currículo claro e conciso, destacando habilidades, projetos e experiências.        | 1 semana           | Não iniciado      |
+| 8. Preparar Carta de Apresentação | Redigir uma carta de apresentação personalizada para as vagas de interesse.           | 1 semana           | Não iniciado      |
+| 9. Aplicar para Vagas    | Pesquisar e se candidatar a vagas de desenvolvedor Java Júnior em sites de emprego e redes sociais. | Contínuo           | Não iniciado      |
+| 10. Preparar para Entrevistas | Estudar perguntas comuns em entrevistas e praticar com simulações.                       | 2 semanas          | Não iniciado      |
+| 11. Networking           | Participar de meetups, webinars e grupos de desenvolvedores para fazer conexões profissionais.   | Contínuo           | Não iniciado      |
+| 12. Feedback e Aprendizado | Após entrevistas, buscar feedback para melhorar em futuras oportunidades.                     | Contínuo           | Não iniciado      |
+
+### Dicas Adicionais:
+- **Consistência é Fundamental**: Dedique tempo diariamente ou semanalmente para estudar e praticar.
+- **Documentação e Recursos**: Utilize a documentação oficial do Java e recursos online como cursos, tutoriais e vídeos.
+- **Comunidade**: Participe de fóruns como Stack Overflow e grupos no LinkedIn para tirar dúvidas e aprender com outros desenvolvedores.
+- **Soft Skills**: Além das habilidades técnicas, trabalhe em habilidades de comunicação e trabalho em equipe, que são essenciais no ambiente de trabalho.
+
+Boa sorte na sua jornada para se tornar um desenvolvedor Java Júnior!
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Caio Veloso\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
